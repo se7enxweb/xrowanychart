@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>xrow Any/Map Chart</name>
-        <version>1.0</version>
+        <version>1.1</version>
+        <status>community</status>
         <copyright>Copyright (C) 2013 xrow GmbH</copyright>
         <author>Björn Dieding</author>
         <license>GPL License</license>

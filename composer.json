@@ -1,7 +1,7 @@
 {
     "name": "xrow/xrowanychart-ls",
-    "description": "An AnyChart Implementation for eZ Publish. A powertool to create any kind of graphs, diagramms, charts and visual statistics.",
-    "type": "ezpublish-legacy-extension",
+    "description": "An AnyChart Implementation for eZ Publish. A powertool to create any kind of graphs, diagramms, charts and visual statistics. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -14,6 +14,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "xrowanychart"
     }
 }
